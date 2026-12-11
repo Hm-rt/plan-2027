@@ -1,7 +1,7 @@
 // ضع هنا رابط تطبيق Apps Script بعد نشره. اتركه فارغًا لتشغيل المنصة في الوضع التجريبي.
 // SECRET_KEY: إن كان المستودع عامًا فاتركه فارغًا، وستطلبه المنصة مرة واحدة وتحفظه في جهازك.
 export const CONFIG = {
-  SCRIPT_URL: '',
+  SCRIPT_URL: 'https://script.google.com/macros/s/AKfycbwGKYdIbdqw08ePjYrp6JBMp-Ld2602fZFd7rzB7WZCegQer0vAoqphW6K-4rKBK8Cm/exec',
   SECRET_KEY: '',
 };
 
